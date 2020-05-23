@@ -4,17 +4,17 @@
 
 ### OPERATING MANUALS
 
-1. [[BUILD]]: Compiling from sourcecode.
-2. [[SETUP]]: Getting up and running.
-3. [[TUNING]]: Optimizing for your deployment.
+1. [[BUILD]] - Compiling from sourcecode.
+2. [[SETUP]] - Getting up and running.
+3. [[TUNING]] - Optimizing for your deployment.
 
 ### USER GUIDES
 
-* [[Useful console command examples]]
-* [[Troubleshooting problems]]
-* [[Other known problems]]
-* [[About the server]]
-* [[FAQ]] and [[AUQ]]
+* [[Useful console command examples]].
+* [[Troubleshooting problems]].
+* [[Other known problems]].
+* [[About the server]].
+* [[FAQ]] and [[AUQ]].
 
 ## Where can I get help?
 See the matrix room `#test:zemos.net` (aka `#admins:matrix.org`, `#construct:maunium.net`, `#construct:colab.de`).
