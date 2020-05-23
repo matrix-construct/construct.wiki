@@ -12,7 +12,7 @@
 
 * [[Useful console command examples]]
 * [[Troubleshooting problems]]
-* [[Known possible problems]]
+* [[Other known problems]]
 * [[About the server]]
 * [[FAQ]] and [[AUQ]]
 
