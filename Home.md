@@ -1,11 +1,20 @@
-Welcome to the first independent Matrix server!
+# This — is The Construct
 
-This is a ''community editable'' wiki, so you can help documenting server features, usage, or related information.
+[![](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?label=contributions&style=for-the-badge&color=brightgreen)]()
+
+### OPERATING MANUALS
+
+1. [[BUILD]]: Compiling from sourcecode.
+2. [[SETUP]]: Getting up and running.
+3. [[TUNING]]: Optimizing for your deployment.
+
+### USER GUIDES
 
 * [[Useful console command examples]]
+* [[Troubleshooting problems]]
 * [[Known possible problems]]
 * [[About the server]]
-* [Frequently Asked Questions](../blob/master/doc/FAQ.md) and [[AUQ]]
+* [[FAQ]] and [[AUQ]]
 
 ## Where can I get help?
 See the matrix room `#test:zemos.net` (aka `#admins:matrix.org`, `#construct:maunium.net`, `#construct:colab.de`).
