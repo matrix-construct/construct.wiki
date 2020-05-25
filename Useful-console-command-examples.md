@@ -84,6 +84,12 @@ Show events only ? to ?. The first number is ? and the second is ?.
 ### `room purge <room>`
 Remove room data from server [will be backfilled if needed]. May be needed to remove <s>histerical</s> historical rooms causing trouble.
 
+### `room join <room> <user>`
+Grabs the user and throws it into the room.
+- `room join #construct:zemos.net @joe:construct.example.com`
+
+***
+
 <a name="rooms"/>
 
 ## rooms
