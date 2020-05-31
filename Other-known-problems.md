@@ -15,4 +15,4 @@ There are some things which is not yet fixed and knowing it may help to new admi
 * If you screw up the config and the server doesn't start you can force configuraiton by using environment variables like:
   * `ircd_client_sync_linear_buffer_size=524288 bin/construct SERVERNAME`
 
-* Your helpful crowd sits in the room `#test:zemos.net` (alias `#admins:matrix.org, #construct:maunium.net, #construct:colab.de`)
+* Your helpful crowd sits in the room `#construct:zemos.net` (alias `#admins:matrix.org, #construct:maunium.net, #construct:colab.de`)
