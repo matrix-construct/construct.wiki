@@ -52,6 +52,11 @@ the included library directories before executing:
 	https://matrix.org/federationtester/api/report?server_name=host.tld and
 	verify `"AllChecksOK": true`
 
+	> Deleting a listener can be done with the command `net listen del` i.e.
+	`net listen del matrix`
+
+	> Adding a listener with the same name again overwrites it.
+
 4. To use a web-based client like Riot, configure the "web root" directory
 to point at Riot's `webapp/` directory by entering the following:
 	```
