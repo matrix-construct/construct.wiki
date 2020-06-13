@@ -1,8 +1,8 @@
 # PERFORMANCE TUNING
 
 This guide is intended for system administrators to optimize Construct and
-maximize its performance for their environment. This does not cover [BUILD](BUILD.md)
-tuning, and it is expected that Construct is already installed and the [SETUP](SETUP.md)
+maximize its performance for their environment. This does not cover [BUILD](https://github.com/matrix-construct/construct/wiki/BUILD)
+tuning, and it is expected that Construct is already installed and the [SETUP](https://github.com/matrix-construct/construct/wiki/SETUP)
 has been completed.
 
 - Some instructions may reference Construct's configuration system. This is
@@ -17,7 +17,7 @@ methods to change configuration are the same.
 - CHANGES TO CONFIGURATION ARE EFFECTIVE IMMEDIATELY. ERRONEOUS VALUES MAY
 CAUSE UNEXPECTED BEHAVIOR AND RESULT IN PROGRAM TERMINATION. CONFIGURATION
 ERRORS MAY ALSO PREVENT STARTUP. Please see the
-[TROUBLESHOOTING](TROUBLESHOOTING.md#recovering-from-broken-configurations)
+[TROUBLESHOOTING](https://github.com/matrix-construct/construct/wiki/Troubleshooting-problems#recovering-from-broken-configurations)
 guide for how to recover from configuration errors.
 
 ##### Table of Contents
