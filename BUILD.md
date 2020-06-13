@@ -137,15 +137,12 @@ any alternative to the default standard library allocator specify this option.
 #### Enable third-party dynamic allocator libraries
 
 Currently:
-
 ```
---enable-jemalloc
+--disable-jemalloc
 ```
 
 `./configure` will detect alternative `malloc()` implementations found in
-libraries installed on the system (jemalloc/tcmalloc/etc). Construct developers
-may not enable these to be configured by default, falling back on the default
-allocator. To always use one of the alternative allocators use one option here.
+libraries installed on the system (jemalloc/tcmalloc/etc). These are recommended for best performance.
 
 
 #### Logging level
