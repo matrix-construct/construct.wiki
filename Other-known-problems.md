@@ -7,7 +7,7 @@ Before problems, here's a few tips to see whether there *is* a problem:
 
 There are some things which is not yet fixed and knowing it may help to new admins:
 
-* Updating `git pull`s advised to `make clean`ed before (re)build.
+* Updating `git pull`s advised to `make clean`ed before (re)build. (https://github.com/matrix-construct/construct/issues/84)
 
 * Using **LetsEncrypt** certificates works well, but you have to give `fullchain.pem` *twice*:
   * `net listen matrix * 8448 privkey.pem fullchain.pem fullchain.pem`
