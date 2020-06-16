@@ -141,6 +141,9 @@ Note: `log unmask` with no arguments *unmutes all* facilities.
 ## fed        
 Federation related.
 
+### `fed event <event_id>`
+Show the state of an event according to federation.
+
 ### `fed state <room> <server_in_room> eval`
 Re-fetch room states through federation
 
