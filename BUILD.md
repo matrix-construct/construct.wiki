@@ -119,6 +119,12 @@ developers to explore an unterminated program.
 This manually applies full release-mode optimizations even when using
 `--enable-debug`. Implied when not in debug mode.
 
+#### Disable link-time optimization (LTO)
+
+```
+--disable-lto
+```
+LTO is enabled when optimization is enabled (and when the toolchain supports it). When developing in optimized mode, disabling LTO is strongly advised to reduce excessive link times.
 
 #### Disable third-party dynamic allocator libraries
 
