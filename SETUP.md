@@ -29,7 +29,8 @@ the included library directories before executing:
 	```
 	bin/construct host.tld
 	````
-	> There is no configuration file.
+
+	> There is no configuration file. Configuration persists in the database found at the default installed path (i.e. `/var/db/construct/<servername>`) which can be overridden with the environment variable `$ircd_fs_base_db` or `$STATE_DIRECTORY`.
 
 	> Log messages will appear in terminal concluding with notice `IRCd RUN`.
 
