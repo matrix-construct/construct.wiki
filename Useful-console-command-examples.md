@@ -5,7 +5,7 @@ You can use the console (*CTRL-C*) or the *!control:SERVERNAME* room. Riot is su
 Most of these commands are only interesting throughout the betatesting, like unscrewing room or server states, or examining what's going on. 
 
 ## Table of Contents
-1. [rooom](#room)
+1. [room](#room)
 2. [rooms](#rooms)
 3. [conf](#conf)
 4. [log](#log)
