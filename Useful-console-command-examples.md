@@ -66,6 +66,7 @@ There are several ways to interact with the console:
 ##### Primary Administration
 
 - [exit](#exit) - Close the console (ctrl-d/EOF).
+- [conf](#conf) - List and control server configuration.
 - [sync](#sync) - Force flush and synchronize to local storage.
 - [restart](#restart) - Restart the server.
 - [die](#die) - Shutdown the server.
@@ -73,7 +74,6 @@ There are several ways to interact with the console:
 ##### Subsystem Administration
 
 - [aio](#aio) - Information about Linux AIO (on available systems).
-- [conf](#conf) - List and control server configuration.
 - [ctx](#ctx) - Userspace threading lists and controls.
 - [db](#db) - Database system interface.
 - [fs](#fs) - Miscellaneous filesystem related commands.
