@@ -88,10 +88,9 @@ There are several ways to interact with the console:
 ##### Top-level Networking Related:
 
 - [client](#client) - Information and control over incoming connections.
+- [host](#host) - Domain Name System diagnostic suite.
 - [peer](#peer) - Information and control over outgoing connections.
 - [resource](#resource) - Information and control over incoming request handlers.
-
-- [host](#host) - Domain Name System diagnostic suite.
 - [well_known](#well_known) - well-known diagnostic (i.e. `well_known matrix server <host>`)
 
 ##### Miscellaneous Diagnostics & Tools:
