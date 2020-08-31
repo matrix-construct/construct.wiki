@@ -12,6 +12,7 @@
 
 * [[Useful console command examples]].
 * [[Troubleshooting problems]].
+* [[Events dump and rebuild]].
 * [[Other known problems]].
 * [[About the server]].
 * [[FAQ]] and [[AUQ]].
