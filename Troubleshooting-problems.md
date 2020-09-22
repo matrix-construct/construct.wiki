@@ -11,8 +11,9 @@ of *-nolisten -wa -console* options described below.
 
 - *-nolisten* will disable the loading of any listener sockets during startup.
 
-- *-wa* write-avoid will discourage (but not deny) writes to the database. This
-prevents a lot of background tasks and other noise for any maintenance.
+- *-nobackfill* specifically skips the initial-backfill background task.
+
+- *-wa* write-avoid will discourage (but not deny) writes to the database. This prevents a lot of background tasks and other noise, making it easier to conduct maintenance (implies *-nobackfill*).
 
 - *-console* convenience to immediately drop to the adminstrator console
 after startup.
