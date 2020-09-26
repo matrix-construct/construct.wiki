@@ -18,7 +18,7 @@ of *-nolisten -wa -console* options described below.
 - *-console* convenience to immediately drop to the adminstrator console
 after startup.
 
-- *-debug* enables full debug log output.
+- *-debug* increases the logging level to the terminal.
 
 ##### Recovering from broken configurations
 
