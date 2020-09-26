@@ -1,5 +1,11 @@
-
 # TROUBLESHOOTING
+
+- [Useful program options](#Useful-program-options)
+- [Recovering from broken configurations](#Recovering-from-broken-configurations)
+- [Recovering from database corruption](#Recovering-from-database-corruption)
+- [Trouble with reverse proxies and middlewares](#Trouble-with-reverse-proxies-and-middlewares)
+
+***
 
 ##### Useful program options
 
