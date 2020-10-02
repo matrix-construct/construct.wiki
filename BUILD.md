@@ -17,7 +17,7 @@
 your system and match that with the `git checkout` command above.
 
 
-2. **Review special requirements for platforms and packages**
+2. **Review special requirements for your platform**
 
     - Ubuntu (ALL RELEASES):
         You must configure Construct with the option `--with-included-rocksdb`. This will fetch and properly build rocksdb.
