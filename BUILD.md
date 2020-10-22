@@ -31,7 +31,7 @@ the requirements of Construct's embedding.
 3. **Review the installation layout**
 
     At this time it is suggested to supply `./configure` with a `--prefix` path,
-especially for development. Example `--prefix=~/.local/`.
+especially for development. Example `--prefix=$HOME/.local/`.
 
     - Binary executable `$prefix/bin/construct`
     - Shared library `$prefix/lib/libircd.so`
