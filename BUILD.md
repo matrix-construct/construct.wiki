@@ -51,7 +51,7 @@ especially for development. Example `--prefix=$HOME/.local/`.
     export CC=clang
 
     ./autogen.sh
-    ./configure --prefix=$HOME/construct-install
+    ./configure --prefix=$HOME/construct_sysroot
     make install
     ```
 
