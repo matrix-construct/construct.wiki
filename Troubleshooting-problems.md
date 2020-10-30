@@ -52,12 +52,19 @@ transaction (matrix event). The database is consistent for all events up until
 the first corrupt event, called the point-in-time.
 
 When any loss has occurred the daemon will fail to start normally. To enable
-point-in-time recovery use the command-line option `-pitrecdb` at the next
-invocation. Some recent events may be lost.
+point-in-time recovery use the command-line option `-recoverdb point` at the next
+invocation. Some recent events may be lost. If `-recoverdb point` does not work,
+others techniques may be invoked as detailed below. Additional program options such
+as `-single -ro` may be advisable for some salvage techniques.
 
-If `-pitrecdb` does not work, a stronger technique can be invoked with `-recoverdb`. This allows for the point-in-time to be even further in the past. All events going back to the point of corruption will be dropped.
-
-Alternatively, `-repairdb` will drop corrupt data without using point-in-time techniques. This will give the database an inconsistent state. The server must no longer be used. This is for disaster recovery only.
+```
+-recoverdb <option>
+```
+- 🟢 **point** - Recovery mode; rewinds the database to the last consistent state before corruption.
+- 🔴 **skip** -  Salvage mode; drops recent corrupt data, which will leave the database in an inconsistent state.
+- 🔴 **repair** - Salvage mode; finds and drops deep corruption. This will leave the database in an inconsistent state.
+- 🔴 **recover** - Salvage mode; expert use only. Data may be lost.
+- 🔴 **tolerate** - Salvage mode; expert use only.
 
 ##### Trouble with reverse proxies and middlewares
 
