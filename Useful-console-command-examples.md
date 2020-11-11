@@ -185,6 +185,12 @@ Remove room data from server [will be backfilled if needed]. May be needed to re
 Grabs the user and throws it into the room.
 - `room join #construct:zemos.net @joe:construct.example.com`
 
+### `room alias cache`
+Lists the entries in the alias cache.
+
+### `room alias cache del <room_alias>`
+Delete an entry in the cache; forces a fetch next time alias is used.
+
 ***
 
 <a name="rooms"/>
