@@ -299,6 +299,11 @@ List file table statistics for the specifc file of a table. Details internal dat
 ### `user room_tags <mxid>`
 Show room tags of an user. (Supposedly.)
 
+### `user register <localname> <password>`
+Register a new user. Requires a name only:
+* user register test d34bd05ee2e403b1cd199d8068e590615390
+
+
 ***
 
 <a name="redact"/>
