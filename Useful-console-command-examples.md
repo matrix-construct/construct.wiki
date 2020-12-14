@@ -191,6 +191,12 @@ Lists the entries in the alias cache.
 ### `room alias cache del <room_alias>`
 Delete an entry in the cache; forces a fetch next time alias is used.
 
+### `room acquire <room_id> [low depth] [high depth]`
+Fetch & evaluate all missing events in the room, filling in at least from `low depth` to `high depth`. If `high depth` is zero or
+not given, the room's head is fetched from remote servers and filled in from the `low depth`. If neither are given an attempt
+is made to acquire all missing events. This operation may take several minutes. For some rooms it may take several hours.
+
+
 ***
 
 <a name="rooms"/>
