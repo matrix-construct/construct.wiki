@@ -43,11 +43,11 @@ the included library directories before executing:
 
 	```
 	net listen matrix * 8448 privkey.pem cert.pem chain.pem
+    mod reload m_listen
 	```
 	- `matrix` is your name for this listener; you can use any name.
 	- `*` and `8448` is the local address and port to bind.
-	- `privkey.pem` and `cert.pem` and `chain.pem` are paths (ideally
-	absolute paths) to PEM-format files for the listener's TLS.
+	- `privkey.pem` and `cert.pem` and `chain.pem` are paths (ideally absolute paths) to PEM-format files for the listener's TLS.
 
 	> The Matrix Federation Tester should now pass. Browse to
 	https://matrix.org/federationtester/api/report?server_name=host.tld and
