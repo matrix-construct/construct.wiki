@@ -112,6 +112,11 @@ There are several ways to interact with the console:
 - [test](#test) - dlsym(3) the function `bool ircd::ircd_test(const string_view &)` and pass argument.
 - [vg](#vg) - Valgrind hypercall interface (when running in valgrind).
 
+### Auxilary commands:
+
+1. `watch` <second_float> <command with args> - repeatedly run any command (example: `watch 0.25 vm`)
+
+
 ## MXID-as-command
 A Matrix-ID itself is recognized as a command for convenience.
 
