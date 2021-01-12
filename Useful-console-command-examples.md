@@ -114,7 +114,7 @@ There are several ways to interact with the console:
 
 ### Auxilary commands:
 
-1. `watch` <second_float> <command with args> - repeatedly run any command (example: `watch 0.25 vm`)
+1. `watch <second_float> <command with args>` - repeatedly run any command (example: `watch 0.25 vm`)
 
 
 ## MXID-as-command
