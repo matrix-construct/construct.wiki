@@ -1,6 +1,6 @@
 # Administrative Console
 
-#### There are several ways to interact with the console
+### Accessing the Console
 
 1. Administrators with local access can strike *CTRL-C* and interact with the command prompt. This is the same as otherwise raising SIGINT and interacting with the server using standard input and output, which is available to parent processes.
 
@@ -22,9 +22,12 @@
 
     > 👉 Use multiple `-execute` parameters for multiple commands.
 
-🛑 THE CONSOLE HAS COMPLETE CONTROL OF THE SERVER. CHANGES TO SERVER STATE AND CONFIGURATION THROUGH THE CONSOLE ARE EFFECTIVE IMMEDIATELY. **ERRONEOUS VALUES MAY CAUSE UNEXPECTED BEHAVIOR RESULTING IN PROGRAM TERMINATION AND/OR LOSS OF DATA.** ACCESS TO THE !CONTROL ROOM AND SERVER TERMINAL MUST REMAIN RESTRICTED AT ALL TIMES TO AUTHORIZED USERS ONLY.
+#### 🛑 DANGER
+
+THE CONSOLE HAS COMPLETE CONTROL OF THE SERVER. CHANGES THROUGH THE CONSOLE ARE EFFECTIVE IMMEDIATELY. **ERRONEOUS VALUES MAY CAUSE UNEXPECTED BEHAVIOR RESULTING IN ABNORMAL PROGRAM TERMINATION AND/OR LOSS OF DATA.** ACCESS TO THE !CONTROL ROOM AND SERVER TERMINAL MUST REMAIN RESTRICTED AT ALL TIMES TO AUTHORIZED USERS ONLY.
 
 > 👉 To learn more about a command, including the list of all sub-commands, use `help <command>`. We kindly request your contribution for missing help text.
+
 
 ## Table of Contents
 
