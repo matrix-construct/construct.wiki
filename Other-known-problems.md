@@ -15,7 +15,7 @@ There are some things which is not yet fixed and knowing it may help to new admi
 * You may be unsatisfied with the **default DNS caching resolvers** (namely `4.2.2.2` really breaks things), you can change it as:
   * `conf set ircd.net.dns.resolver.servers 1.1.1.1 8.8.8.8 9.9.9.9`
 
-* If you **screw up the config** and the server doesn't start you can force configuraiton by using environment variables like:
+* If you **screw up the config** and the server doesn't start you can force configuration by using environment variables like:
   * `ircd_client_sync_linear_buffer_size=524288 bin/construct SERVERNAME`
 
 * **Your helpful crowd** sits in the room `#construct:zemos.net` (alias `#admins:matrix.org, #construct:maunium.net, #construct:colab.de`)
