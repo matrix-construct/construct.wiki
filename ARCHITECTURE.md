@@ -1,6 +1,35 @@
-# Architectural Philosophy
+# Architecture & Philosophy
 
-### libircd
+Construct's approach is a confluence employing the latest modern technologies
+while being anchored by traditional techniques. The aim is to arrive at a
+conservatively intuitive result, while providing rich functionality and allowing
+for fast-moving features. Choices made for Construct should evoke a
+reminiscence of network software from a bygone era of hallowed simplicity,
+but without being stuck in that era and falling victim to its shortcomings
+and ignoring their modern corrections.
+
+##### Shared-library
+
+> Note: the name `libircd` is to be rebranded for distribution packages.
+
+`libircd.so` is the core utility library for the Construct executable. This
+library includes developer utilities, configuration, statistics, filesystem,
+networking, cryptography, loadable modules, and support for various serializations,
+encodings, etc.
+
+It does _not_ include business-logic or specific application support
+(such as Matrix). It is able to load `libircd_matrix.so` to provide such support on
+command. For this reason `libircd.so` is the only library the executable must
+explicitly load.
+
+##### Runs only one server at a time
+
+Keeping with the spirit of simplicity of the original architecture, `libircd`
+continues to be a "singleton" object which uses globals and keeps actual server
+state in the library itself. In other words, **only one IRC daemon can exist
+within a process's address space at a time.** Whether or not this was a pitfall
+of the original design, it has emerged over the decades as a very profitable
+decision for making IRCd an accessible open source internet project.
 
 ##### Single-threaded✝
 
@@ -44,15 +73,6 @@ complex operation which may involve many micro-ops behind the scenes. This
 approach relegates the asynchronous callback pattern to simple tasks contained
 within specific units which require scale, encapsulating the complexity away
 from the rest of the project.
-
-##### Runs only one server at a time
-
-Keeping with the spirit of simplicity of the original architecture, `libircd`
-continues to be a "singleton" object which uses globals and keeps actual server
-state in the library itself. In other words, **only one IRC daemon can exist
-within a process's address space at a time.** Whether or not this was a pitfall
-of the original design, it has emerged over the decades as a very profitable
-decision for making IRCd an accessible open source internet project.
 
 ##### Formal grammars, RTTI, exceptions
 
