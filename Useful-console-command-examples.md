@@ -323,6 +323,10 @@ List table statistics for one table, listing the specific database files the tab
 
 List file table statistics for the specifc file of a table. Details internal data, including compression.
 
+### `db check <db>`
+
+Check database for basic consistency.
+
 ***
 
 <a name="user"/>
