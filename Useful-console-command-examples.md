@@ -151,23 +151,23 @@ Room aliases are resolved to a `room_id` throughout all console commands. In thi
 
 ## room
 <room> can be
-* room_id (`!kjkjkjljlkjkljlk:example.com`)
-* alias (`#alias:example.com`)
+* room_id (`!AAAANTUiY1fBZ230:zemos.net`)
+* alias (`#construct-server:grin.hu`)
 
 ### `room events <room>`
 lookup room events
 
 ### `room head reset <room>`
-Rebootstrap room: try to clear and re-retrieve all data from the start
+Rebootstrap room: try to clear and re-retrieve all data from the start.
 
 ### `room restrap <join-event_id> <member_server>`
-Re-bootstrap a room from a known join event, using any server which has the said event. Can be usd to rebuild the room graph in case of... need.
+Re-bootstrap a room from a known join event, using any server which has the said event. Can be usd to rebuild the room graph in case of… need.
 
 ### `room get <room> [<event_type> [<mxid>]]`
 List room events, optionally restricting to the given type or the given mxid. Maybe any of them.
 
 ### `room state <room>`
-Get complete room state according to the server
+Get complete room state according to the server.
 
 ### `room state rebuild <room>`
 Manually rebuild the _present_ `room state` from the `room state space`. Required if the present state resolves incorrectly or falls out of sync due to bugs or missing functionality in the server.
@@ -189,6 +189,7 @@ Show room events (or at least the first few ones).
 
 ### `room events <room> <int> <int>`
 Show events only ? to ?. The first number is ? and the second is ?.
+*FIXME*
 
 ### `room purge <room>`
 Remove room data from server [will be backfilled if needed]. May be needed to remove <s>histerical</s> historical rooms causing trouble.
@@ -216,7 +217,7 @@ is made to acquire all missing events. This operation may take several minutes. 
 ## rooms
 
 ### `rooms head reset remote_joined_only`
-Mass reset room heads of remote rooms
+Mass reset room heads of remote rooms.
 
 ***
 
@@ -225,11 +226,18 @@ Mass reset room heads of remote rooms
 ## conf
 Configuration and settings.
 
-### `conf set ircd.log.info.file.enable true`
+### `conf [config_string_start]`
+Show all config variables. 
+If you give it a string (like `conf ircd.m.media`) it will list all the config variables starting with that string.
+
+### `conf get <variable>` and `conf set <variable> <value>` 
+Get/Set a config variable. The `value` part is not type checked so try not to put numbers into booleans, etc.
+
+#### `conf set ircd.log.info.file.enable true`
 Enable logging to file(s).
 
 ### `conf diff`
-Show all differences between your current configuration and the defaults.
+Show all differences between your current configuration and the defaults. Very useful to see all your config changes from the defaults.
 
 ***
 
@@ -242,7 +250,9 @@ Log level and facility control.
 List all logging facilities. `CONSOLE` and `FILE` are displayed if active.
 
 ### `log level [level-name]`
-Enable log levels equal and less than provided level (affects console only). Most severe log level is CRITICAL (0) and least severe level is DEBUG (7). Therefor `log level CRITICAL` only displays CRITICAL messages.
+Enable log levels equal and less than provided level (affects console only). Most severe log level is CRITICAL (0) and least severe level is DEBUG (7). Therefore `log level CRITICAL` **only** displays CRITICAL messages.
+
+Most of the DEBUG level messages require you to compile the server with `--enable-debug`, see [[BUILD]].
 
 ### `log mask [facility] [...]`
 Only enables facilities listed (affects console only). All other facilities are muted.
@@ -283,8 +293,13 @@ Information on a database (`events`, `media`).
 ### `db columns <db>`
 Show database columns (and their size).
 
-### `db compact <db> <table>`
+### `db compact <db> [<table>]`
 Call a *RocksDB* compaction on *db* (`events` or `media`) *table* (like `_room_head`).
+The purpose of the compaction is…
+
+### `db sort <db>`
+…(I guess it does sort/index the table for faster access?)…
+*FIXME*
 
 ### `db cache events *`
 Majority of the memory usage is db cache. This command shows the memory usage of the db cache. If you use two stars (`**`) you get the details. 
@@ -335,6 +350,9 @@ public rooms you must give the user with permission to redact.
 Some examples:
 - `redact !dns:your.host well-known.matrix.server some.host` - drop record from the well-known cache.
 - `redact !dns:your.host ircd.net.dns.rrs.AAAA some.host` - drop ip6 record from the DNS cache.
+<!-- syntax? FIXME
+- `redact !OGEhHVWSdvArJzumhm:matrix.org m.room.message $-VqRZm3AfZURKs0h4Q29tN_-Av-QsRpiD_IlXk3Y1KY @mjolnir:matrix.org`
+-->
 
 ***
 
