@@ -33,9 +33,9 @@ THE CONSOLE HAS COMPLETE CONTROL OF THE SERVER. CHANGES THROUGH THE CONSOLE ARE 
 
 ##### Commands for a specific element of Matrix:
 
-1. `$` [event](#event) - Atomic unit of Matrix protocol.
-2. `!` [room](#room) - Collection of events in a timeline.
-3. `@` [user](#user) - Party to the Matrix Protocol.
+1. `$` [event](#event) - Atomic unit of the Matrix protocol.
+2. `@` [user](#user) - Party to the Matrix protocol.
+3. `!` [room](#room) - Collection of events in a timeline.
 4. `+` [group](#bridge) - Collection of rooms and users.
 5. `:` [node](#node) - Collection of users (a.k.a. origin, server).
 6. [bridge](#bridge) - Management of an application-service.
