@@ -18,8 +18,6 @@ Given a fresh (or non-existent) database, Construct performs an automatic "boots
 
 > 👉 The `events/` database is found at `/var/db/construct/<hostname>/events/` by default but its exact location may vary on different systems.
 
-> ❗ Do not disturb any other databases in the directory. If your installation contains other databases such as `media/` ensure they remain exactly as-is.
-
 3. Start the server with the additional `-bootstrap <path>` program option; example:
 ```
 ircd_db_wal_enable=false bin/construct -bootstrap <path> <hostname>
