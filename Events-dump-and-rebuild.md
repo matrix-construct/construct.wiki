@@ -20,8 +20,8 @@ Given a fresh (or non-existent) database, Construct performs an automatic "boots
 
 3. Start the server with the additional `-bootstrap <path>` program option; example:
 ```
-ircd_db_wal_enable=false bin/construct -bootstrap <path> <hostname>
+bin/construct -bootstrap <path> <hostname>
 ```
-> ❗ Setting the configuration item `ircd_db_wal_enable=false` through the environment optimizes the bootstrap process by disabling the database's journal (Write-Ahead-Log). The database will be inconsistent after a crash; you will have to start again at step 2. A clean shutdown of the database is essential for a properly working result.
+> ❗ The database will be inconsistent after a crash; you will have to start again at step 2. A clean shutdown of the database is essential for a properly working result.
 
 4. Restart the server with your normal program options to resume service.
