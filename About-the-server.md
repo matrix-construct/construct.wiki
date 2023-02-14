@@ -1,4 +1,4 @@
-* Memory use is about 150 MB for a fresh install, 600 MB after a week (by joining a dozen largest available rooms).
+* Memory use is about 150 MiB for a fresh install, 600 MiB after a week (by joining a dozen largest available rooms). After an extended period memory use may grow to around 1 GiB give or take.
 
 * Database is RocksDB. Fast. Small. Tough to query directly. ;-) But you have both *console* and *!control* room.
 
