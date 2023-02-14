@@ -10,6 +10,7 @@
 
 ## User Guides
 
+* [[Bridges]].
 * [[Useful console command examples]].
 * [[Troubleshooting problems]].
 * [[Events dump and rebuild]].
