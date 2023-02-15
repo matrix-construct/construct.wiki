@@ -21,5 +21,3 @@
     > If the bridge has already been registered before then the prior configuration will be overwritten.
 
     > The console command `bridge` will list all bridges by ID. `bridge <id>` will confirm the configuration for the bridge.
-
-4. The bridge module may have to be reloaded `mod reload m_bridge` in the console to take effect.
