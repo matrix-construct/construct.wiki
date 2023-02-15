@@ -6,7 +6,8 @@ instructions in [BUILD](https://github.com/matrix-construct/construct/wiki/BUILD
 
 #### NOTES
 
-- We will refer to your server as `host.tld`. For those familiar with matrix: this is your _origin_ and mxid `@user:host.tld` hostpart. If you delegate your server's location to something like `matrix.host.tld:1234` we refer to this as your _servername_.
+- We will refer to your server as `host.tld`. For those familiar with matrix:
+this is your _origin_ and mxid `@user:host.tld` hostpart. Your `well-known` delegation is not relevant here.
 
 - If you built construct yourself as a standalone build you will need to add
 the included library directories before executing:
@@ -17,7 +18,7 @@ the included library directories before executing:
 
 1. Execute
 
-	There are two arguments: `bin/construct <origin> [servername]`. If the _servername_ argument is missing, the _origin_ will be used for it instead. For well-known delegations the _servername_ should be different from the _origin_.
+	There is one argument: `<origin>` described in the notes above (your `host.tld`).
 
 	```
 	bin/construct host.tld
