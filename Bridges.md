@@ -20,6 +20,10 @@
     bridge set /path/to/registration.json
     ```
 
-    > If the bridge has already been registered before then the prior configuration will be overwritten.
+    > If the bridge has already been registered before then the prior configuration will be overwritten. Use `bridge add` to error instead of overwriting.
 
     > The console command `bridge` will list all bridges by ID. `bridge <id>` will confirm the configuration for the bridge.
+
+    > Registrations and/or updates will take effect immediately without restarting the server or reloading `m_bridge`
+
+    > `bridge del <id>` will redact the registration and disconnect the bridge.
