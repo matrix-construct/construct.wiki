@@ -2,7 +2,7 @@
 
 1. [Follow instructions for setting up your bridge](https://docs.mau.fi/bridges/python/setup.html). This should produce a `registration.yaml` file.
 
-    - Add the prefix `bridge_` to the `as_token`.
+    - Add the prefix "bridge_" to the `as_token`. Example: `as_token: bridge_1m9jt3xt6qdb4...`
 
     - The bridge `id` and the `sender_localpart` have to match at this time.
 
