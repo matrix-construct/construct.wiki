@@ -58,8 +58,16 @@ the first corrupt event, called the point-in-time.
 When any loss has occurred the daemon will fail to start normally. To enable
 point-in-time recovery use the command-line option `-recoverdb point` at the next
 invocation. Some recent events may be lost. If `-recoverdb point` does not work,
-others techniques may be invoked as detailed below. Additional program options such
-as `-single -ro` may be advisable for some salvage techniques.
+others techniques may be invoked as detailed below.
+
+In some cases the daemon will start normally without the need for any recovery mode
+but later encounter hard corruption. Only the `-recoverdb repair` mode is effective
+against this.
+
+> :exclamation: It is advised that any recovery is performed in `-single` mode. Additional program
+options such as `-safe` or `-ro` may be useful for some salvage techniques.
+
+> :exclamation: After employing a salvage mode one should strongly consider an [events dump and rebuild](https://github.com/matrix-construct/construct/wiki/Events-dump-and-rebuild).
 
 ```
 -recoverdb <option>
