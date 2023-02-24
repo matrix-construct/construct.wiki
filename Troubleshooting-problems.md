@@ -96,11 +96,17 @@ its default, for example by entering the following in !control or console:
 conf set ircd.client.max_client_per_peer 65535
 ```
 
-2. The server does not yet support non-SSL listening sockets. Administrators
-may have to generate locally signed certificates for communication from the
-reverse-proxy.
+2. The server does not yet support non-SSL listening sockets. If the proxy generates ACME certificates you can use those same certificates for your Construct listener. The proxy will have to be configured to forward SNI, for example with Caddy:
+```
+https://construct.chat:8448
+reverse_proxy https://localhost:1234 {
+    transport http {
+        tls_server_name construct.chat
+    }
+}
+```
 
-3. Ensure the reverse-proxy is not rewriting the `Host:` header which is sent to Construct. The header must appear exactly as sent by remote clients.
+3. Avoid rewriting the `Host:` header which is sent to Construct. The header should appear as sent by remote clients.
 
 4. Ensure the reverse-proxy is not setting `Connection: close` when communicating to Construct. The ideal middleware is configured to maintain a pool of persistent connections and pipeline requests. As a hint based on Construct's default settings at the time of this writing, the optimal connection count from the middleware is 64, and up to 128.
 
