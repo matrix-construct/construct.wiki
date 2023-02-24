@@ -13,6 +13,11 @@
 * [[Bridges]].
 * [[Useful console command examples]].
 * [[Troubleshooting problems]].
+    * [Program options for troubleshooting](https://github.com/matrix-construct/construct/wiki/Troubleshooting-problems#Useful-program-options).
+    * [Reverse proxies and middlewares](https://github.com/matrix-construct/construct/wiki/Troubleshooting-problems#Trouble-with-reverse-proxies-and-middlewares).
+    * [Recovering from broken configurations](https://github.com/matrix-construct/construct/wiki/Troubleshooting-problems#Recovering-from-broken-configurations).
+    * [Recovering from database corruption](https://github.com/matrix-construct/construct/wiki/Troubleshooting-problems#Recovering-from-database-corruption).
+    * [Timeouts while resolving domain names](https://github.com/matrix-construct/construct/wiki/Troubleshooting-problems#Timeouts-while-resolving-domain-names).
 * [[Events dump and rebuild]].
 * [[Other known problems]].
 * [[About the server]].
