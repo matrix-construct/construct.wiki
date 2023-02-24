@@ -89,14 +89,7 @@ address on different ports.
 At this time there are some known issues with reverse proxies which may be
 mitigated by administrators having reviewed the following:
 
-1. The connection limit from a single remote IP address must be raised from
-its default, for example by entering the following in !control or console:
-
-```
-conf set ircd.client.max_client_per_peer 65535
-```
-
-2. The server does not yet support non-SSL listening sockets. If the proxy generates ACME certificates you can use those same certificates for your Construct listener. The proxy will have to be configured to forward SNI, for example with Caddy:
+1. The server does not yet support non-SSL listening sockets. If the proxy generates ACME certificates you can use those same certificates for your Construct listener. The proxy will have to be configured to forward SNI, for example with Caddy:
 ```
 https://construct.chat:8448
 reverse_proxy https://localhost:1234 {
@@ -104,6 +97,13 @@ reverse_proxy https://localhost:1234 {
         tls_server_name construct.chat
     }
 }
+```
+
+2. If the proxy does not run on localhost, the connection limit from a single remote IP address must
+be raised from its default, for example by entering the following in !control or console:
+
+```
+conf set ircd.client.max_client_per_peer 65535
 ```
 
 3. Avoid rewriting the `Host:` header which is sent to Construct. The header should appear as sent by remote clients.
