@@ -16,7 +16,9 @@ the included library directories before executing:
 
 ### PROCEDURE
 
-1. Execute
+0. If you are running in a container, please see the [non-interactive setup](https://github.com/matrix-construct/construct/wiki/SETUP#non-interactive) section; then skip to step 5.
+
+1. Execute.
 
 	There is one argument: `<origin>` described in the notes above (your `host.tld`).
 
@@ -29,7 +31,7 @@ the included library directories before executing:
 	> Log messages will appear in terminal concluding with notice `IRCd RUN`.
 
 
-2. Strike ctrl-c on keyboard for interactive setup or skip to the [non-interactive setup](https://github.com/matrix-construct/construct/wiki/SETUP#non-interactive) section.
+2. Strike ctrl-c on keyboard:
 	> The command-line console will appear for interactive setup.
 
 
@@ -58,7 +60,7 @@ to point at Riot's `webapp/` directory by entering the following:
 	mod reload web_root
 	```
 
-6. Browse to `https://host.tld:8448/`
+5. Browse to `https://host.tld:8448/`
 
 	- Register a user at the console with the command `user register <username> <password>` as registration through clients is disabled by default.
 
@@ -77,6 +79,7 @@ ircd_listen_matrix_certificate_chain_path=/path/to/my/chain
 ircd_web_root_path=/path/to/riot-web/webapp/
 /bin/construct host.tld
 ```
+> If you do not have a certificate chain file, repeat the certificate path in its place.
 
 > :exclamation: Unlike the interactive setup, this configuration will not be persisted in the database.
 
