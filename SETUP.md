@@ -16,7 +16,7 @@ the included library directories before executing:
 
 ### PROCEDURE
 
-0. If you are running in a container, please see the [non-interactive setup](https://github.com/matrix-construct/construct/wiki/SETUP#non-interactive) section; then skip to step 5.
+> If you are running a container see the [non-interactive setup](https://github.com/matrix-construct/construct/wiki/SETUP#non-interactive) section.
 
 1. Execute.
 
