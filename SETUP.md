@@ -42,15 +42,14 @@ the included library directories before executing:
 	- `matrix` is your name for this listener; you can use any name.
 	- `*` and `8448` is the local address and port to bind.
 	- `privkey.pem` and `cert.pem` and `chain.pem` are paths (ideally absolute paths) to PEM-format files for the listener's TLS.
+	- If you only have two files (e.g. `privkey.pem` and `cert.pem`) then repeat `cert.pem` twice in the command so it takes the place of `chain.pem`.
 
 	> The Matrix Federation Tester should now pass. Browse to
 	https://matrix.org/federationtester/api/report?server_name=host.tld and
 	verify `"AllChecksOK": true`
 
 	> Deleting a listener can be done with the command `net listen del` i.e.
-	`net listen del matrix`
-
-	> Adding a listener with the same name again overwrites it.
+	`net listen del matrix`. Adding a listener with the same name again overwrites it.
 
 4. To use a web-based client like Riot, configure the "web root" directory
 to point at Riot's `webapp/` directory by entering the following:
