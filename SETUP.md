@@ -43,8 +43,8 @@ the included library directories before executing:
 	```
 	- `matrix` is your name for this listener; you can use any name.
 	- `*` and `8448` is the local address and port to bind.
-	- `privkey.pem` and `cert.pem` and `chain.pem` are paths (ideally absolute paths) to PEM-format files for the listener's TLS.
-	- If you only have two files (e.g. `privkey.pem` and `cert.pem`) then repeat `cert.pem` twice in the command so it takes the place of `chain.pem`.
+	- For non-SSL listeners, omit all of the pem files from the command.
+	- `privkey.pem` and `cert.pem` and `chain.pem` are paths (ideally absolute paths) to PEM-format files for the listener's TLS. If you only have two files (e.g. `privkey.pem` and `cert.pem`) then repeat `cert.pem` twice in the command so it takes the place of `chain.pem`.
 
 	> The Matrix Federation Tester should now pass. Browse to
 	https://matrix.org/federationtester/api/report?server_name=host.tld and
@@ -79,6 +79,8 @@ ircd_listen_matrix_certificate_chain_path=/path/to/my/chain
 ircd_web_root_path=/path/to/riot-web/webapp/
 /bin/construct host.tld
 ```
+> For non-SSL listeners, omit all certificate and key variables.
+
 > If you do not have a certificate chain file, repeat the certificate path in its place.
 
 > :exclamation: Unlike the interactive setup, this configuration will not be persisted in the database.
