@@ -89,7 +89,7 @@ address on different ports.
 At this time there are some known issues with reverse proxies which may be
 mitigated by administrators having reviewed the following:
 
-1. The server does not yet support non-SSL listening sockets. If the proxy generates ACME certificates you can use those same certificates for your Construct listener. The proxy will have to be configured to forward SNI, for example with Caddy:
+1. _Construct now supports plaintext listener sockets and this point can be ignored._ If the proxy generates ACME certificates you can use those same certificates to encrypt the link to Construct. The proxy will have to be configured to forward SNI, for example with Caddy:
 ```
 https://construct.chat:8448
 reverse_proxy https://localhost:1234 {
@@ -106,7 +106,7 @@ be raised from its default, for example by entering the following in !control or
 conf set ircd.client.max_client_per_peer 65535
 ```
 
-3. Avoid rewriting the `Host:` header which is sent to Construct. The header should appear as sent by remote clients.
+3. Avoid rewriting the `Host:` header which is sent to Construct. The header should appear as sent by remote clients. _This is no longer a hard requirement with recent versions of Matrix protocol and this is likely not the source of your trouble._
 
 4. Ensure the reverse-proxy is not setting `Connection: close` when communicating to Construct. The ideal middleware is configured to maintain a pool of persistent connections and pipeline requests. As a hint based on Construct's default settings at the time of this writing, the optimal connection count from the middleware is 64, and up to 128.
 
