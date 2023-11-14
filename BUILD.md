@@ -2,6 +2,9 @@
 
 1. **Fetch dependencies**
 
+    - Ubuntu Mantic (23.10):
+    ```autoconf autoconf2.13 autoconf-archive automake autotools-dev build-essential ca-certificates cmake curl git libatomic1 libgraphicsmagick1-dev libgraphicsmagick-q16-3 libicu-dev libjemalloc2 libjemalloc-dev liblz4-1 liblz4-dev libmagic1 libmagic-dev libnss-db libpng16-16 libpng-dev libsodium23 libsodium-dev libssl3 libssl-dev libtool libzstd1 libzstd-dev shtool xxd xz-utils libboost-chrono1.81.0 libboost-chrono1.81-dev libboost-context1.81.0 libboost-context1.81-dev libboost-coroutine1.81.0 libboost-coroutine1.81-dev libboost-system1.81.0 libboost-system1.81-dev libboost-thread1.81.0 libboost-thread1.81-dev```
+
     - Ubuntu Jammy (22.04):
     ```autoconf autoconf2.13 autoconf-archive automake autotools-dev build-essential ca-certificates cmake curl git libatomic1 libboost-chrono1.74 libboost-chrono1.74-dev libboost-context1.74 libboost-context1.74-dev libboost-coroutine1.74 libboost-coroutine1.74-dev libboost-system1.74 libboost-system1.74-dev libboost-thread1.74 libboost-thread1.74-dev libgraphicsmagick1-dev libgraphicsmagick-q16-3 libicu-dev libjemalloc2 libjemalloc-dev liblz4-1 liblz4-dev libmagic1 libmagic-dev libnss-db libpng16-16 libpng-dev libsctp1 libsctp-dev libsodium23 libsodium-dev libssl3 libssl-dev libtool libzstd1 libzstd-dev llvm-spirv mesa-opencl-icd ocl-icd-opencl-dev shtool xxd xz-utils```
 
